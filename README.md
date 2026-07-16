@@ -23,8 +23,6 @@
 
 Aplikasi membaca nilai percepatan pada sumbu X, Y, dan Z. Nilai tersebut kemudian dihitung untuk menentukan kekuatan gerakan perangkat. Saat kekuatan gerakan melewati batas sensitivitas, aplikasi akan mencatatnya sebagai satu goyangan.
 
-Aplikasi ini dibuat untuk memenuhi tugas kelas teori pada mata kuliah **Teknologi Mobile Kelas B**.
-
 ## Fitur Utama
 
 - Membaca data accelerometer secara real-time
@@ -170,8 +168,3 @@ final bool shakeDetected =
 - [x] Menjalankan dan menghentikan sensor
 - [x] Membuat tampilan glassmorphism
 - [x] Menambahkan efek glow
-
-
-<p align="center">
-  Proyek tugas Kelas Teori Teknologi Mobile Kelas B.
-</p>
