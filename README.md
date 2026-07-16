@@ -1,4 +1,4 @@
-# Shake Detector
+# Shake Detector App
 
 <p align="center">
   Aplikasi Flutter untuk mendeteksi goyangan perangkat menggunakan sensor accelerometer.
@@ -15,19 +15,11 @@
 | **Kelas** | **B** |
 | **Jenis Tugas** | **Tugas Kelas Teori** |
 
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-34A853" alt="Platform">
-  <img src="https://img.shields.io/badge/Status-Aktif-success" alt="Status">
-</p>
-
 ---
 
 ## Tentang Aplikasi
 
-**Shake Detector** adalah aplikasi mobile berbasis Flutter yang dapat mendeteksi goyangan perangkat secara langsung menggunakan data accelerometer.
+**Shake Detector App** adalah aplikasi mobile berbasis Flutter yang dapat mendeteksi goyangan perangkat secara langsung menggunakan data accelerometer.
 
 Aplikasi membaca nilai percepatan pada sumbu X, Y, dan Z. Nilai tersebut kemudian dihitung untuk menentukan kekuatan gerakan perangkat. Saat kekuatan gerakan melewati batas sensitivitas, aplikasi akan mencatatnya sebagai satu goyangan.
 
