@@ -5,7 +5,7 @@
 </p>
 
 
-## Identitas Mahasiswa
+## Identitas Mahasiswi
 
 | Keterangan | Informasi |
 |---|---|
